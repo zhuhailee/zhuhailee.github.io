@@ -23,7 +23,7 @@ classes: wide
   <img src="/assets/research/Halpha_flux_gallery.png" alt="VLT/MUSE Hα gallery of 60 protoplanetary disks">
 </figure>
 
-## A VLT/MUSE Survey for Jets in 75 Protoplanetary Disks
+## A VLT/MUSE Survey for Jets in 60 Protoplanetary Disks
 (Li, Z. et al. 2026; in prep.)
 
 We find ~25 jets in 60 protoplanetary disks observed with VLT/MUSE. With this large gallery, we investigate their geometry, heating, and launching mechanisms using their morphology across multiple emission lines.
