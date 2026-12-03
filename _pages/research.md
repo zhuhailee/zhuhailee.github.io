@@ -21,7 +21,6 @@ classes: wide
 
 <figure>
   <img src="/assets/research/Halpha_flux_gallery.png" alt="VLT/MUSE Hα gallery of 60 protoplanetary disks">
-  <figcaption>VLT/MUSE Hα gallery showing the final starlight-subtracted images of all 60 protoplanetary disks in our census. In each panel, the central yellow star marks the host star and the white scale bar shows 100 au; for some systems, the flux has been multiplied by the factor shown in parentheses in the upper-left corner to fit the common color scale. All panels span a radius of 2.5″, except PDS 70 (0.75″) to highlight its known accreting protoplanets PDS 70 b and c.</figcaption>
 </figure>
 
 ## A VLT/MUSE Survey for Jets in 75 Protoplanetary Disks
@@ -30,6 +29,5 @@ classes: wide
 We find ~25 jets in 60 protoplanetary disks observed with VLT/MUSE. With this large gallery, we investigate their geometry, heating, and launching mechanisms using their morphology across multiple emission lines.
 
 <figure>
-  <img src="/assets/research/jet_gallery_noname.png" alt="Gallery of protoplanetary disks and jets observed with ALMA and VLT/MUSE">
-  <figcaption>Gallery of ALMA dust-continuum images (orange/purple) overlaid with VLT/MUSE jet emission (blue). Scale bars denote 100 au (white) or 50 au (cyan), and white ellipses show the ALMA synthesized beams.</figcaption>
+  <img src="/assets/research/jet_gallery_noname.jpg" alt="Gallery of protoplanetary disks and jets observed with ALMA and VLT/MUSE">
 </figure>
