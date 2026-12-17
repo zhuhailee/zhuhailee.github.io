@@ -9,10 +9,10 @@ author_profile: true
 ---
 
 
-I'm Zhuhai Li (李竹海), a phd candidate at peking university (2024-present), working with [Prof. Ruobing Dong](https://www.ruobingdong.com).
+I'm Zhuhai Li (李竹海), a PhD candidate at [Peking University](https://english.pku.edu.cn/index.html) (2024–present), working with [Prof. Ruobing Dong](https://www.ruobingdong.com).
 
-My research foucus on exoplanet and high contrast imaging:
+My research focuses on exoplanets and high-contrast imaging:
 
-* High contrast imaging, especially with VLT/MUSE
-* Protoplanetary disk evolution and dispersion, especially in disk jet/wind 
+* High-contrast imaging, especially with VLT/MUSE
+* Protoplanetary disk evolution and dispersal, especially disk jets and winds
 * Accretion mechanisms of protoplanets
