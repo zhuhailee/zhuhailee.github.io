@@ -15,7 +15,7 @@ classes: wide
 <span style="color:gray"><font size="6">PhD Research (2024-present)</font></span>
 
 ## The Rarity of Accreting Protoplanets in the Full VLT/MUSE Hα Census
-(Li, Z. et al. 2026, *ApJL*; [SciX](https://doi.org/10.3847/2041-8213/aec91c) · [Data on Figshare](https://doi.org/10.6084/m9.figshare.35107117))
+(Li, Z. et al. 2026, [*ApJL*](https://doi.org/10.3847/2041-8213/aec91c); [Data on Figshare](https://doi.org/10.6084/m9.figshare.35107117))
 
 **How common are actively accreting giant planets inside structured protoplanetary disks?** To address this, I led a uniform VLT/MUSE census of 60 disks, the largest Hα search for accreting protoplanets to date, recovering all previously known companions (including PDS 70 b and c) and uncovering a new protoplanet candidate around HD 34282. Our results place a 95% upper limit of 14% on the fraction of disks hosting unobscured, actively accreting giant protoplanets no fainter in Hα than WISPIT 2b across 40–100 au, while fainter accretors like PDS 70 b and c remain largely beyond current sensitivity limits. Moreover, if embedded planets are common and unobscured, they typically accrete at less than ~1% of their host star's rate; otherwise, they would be observable in our survey.
 
